@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cramer's Rule</title>
+    <link rel="stylesheet" href="../linear.css">
+</head>
+
+<body onload="generateMatrix()">
+
+<div class="container">
+
+    <div class="header">
+        <h1>Cramer's Rule</h1>
+        <p>Numerical Analysis</p>
+    </div>
+
+    <div class="content">
+
+        <div class="left">
+
+            <h2>Enter Matrix Size:</h2>
+
+            <label>Size</label>
+            <select id="size" onchange="generateMatrix()">
+                <option value="2">2 × 2</option>
+                <option value="3" selected>3 × 3</option>
+                <option value="4">4 × 4</option>
+            </select>
+
+            <button class="generate" onclick="generateMatrix()">Generate Matrix</button>
+
+            <hr>
+
+            <h3>Result:</h3>
+            <div id="resultBox"></div>
+
+        </div>
+
+        <div class="right">
+
+            <div id="matrixContainer"></div>
+
+            <button class="solve" onclick="solveCramer()">Solve</button>
+
+            <div id="stepsBox"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="cramer.js"></script>
+
+</body>
+</html>

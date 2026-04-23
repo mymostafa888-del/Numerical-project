@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gauss Method</title>
+    <link rel="stylesheet" href="../linear.css">
+</head>
+
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>Gauss Method</h1>
+        <p>Numerical Analysis</p>
+    </div>
+
+    <div class="content">
+
+        <div class="left">
+
+            <h2>Enter Matrix Size:</h2>
+
+            <label>Size</label>
+            <select id="size">
+                <option value="2">2 × 2</option>
+                <option value="3" selected>3 × 3</option>
+                <option value="4">4 × 4</option>
+            </select>
+
+            <button class="generate" onclick="generateMatrix()">Generate Matrix</button>
+
+            <hr>
+
+            <h3>Result:</h3>
+            <div class="result" id="result"></div>
+
+        </div>
+
+        <div class="right">
+
+            <div class="matrix" id="matrixContainer"></div>
+
+            <button class="solve" onclick="solve()">Solve</button>
+            <div id="steps"></div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="gauss.js"></script>
+</body>
+</html>

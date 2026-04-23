@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gauss Jordan With Partial Pivoting</title>
+    <link rel="stylesheet" href="../linear.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Gauss Jordan (Partial Pivoting)</h1>
+        <p>Numerical Analysis</p>
+    </div>
+
+    <div class="content">
+
+        <div class="left">
+
+            <h3>Matrix Size:</h3>
+
+            <select id="size">
+                <option value="2">2 × 2</option>
+                <option value="3" selected>3 × 3</option>
+                <option value="4">4 × 4</option>
+            </select>
+
+            <button class="generate" onclick="generateMatrix()">Generate</button>
+
+            <h3>Result:</h3>
+
+            <div id="resultBox" class="result"></div>
+        </div>
+
+        <div class="right">
+            <div id="matrixContainer"></div>
+
+            <button class="solve" onclick="solvePivot()">Solve</button>
+
+            <div id="steps"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="pivot_jordan.js"></script>
+</body>
+</html>

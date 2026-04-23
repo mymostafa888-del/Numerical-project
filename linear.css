@@ -1,0 +1,166 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #5b86e5, #36d1dc);
+    margin: 0;
+}
+
+
+.container{
+    width:90%;
+    margin:30px auto;
+    background:#eaeaf0;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.header{
+    background: linear-gradient(to right,#1e3c72,#2a5298);
+    color:white;
+    text-align:center;
+    padding: 35px;
+}
+
+.header h1{
+    margin: 0;
+}
+
+.header p{
+    margin: 5px;
+    opacity: 0.8;
+}
+
+.content{
+    display: flex;
+}
+
+.left{
+    width: 30%;
+    padding: 25px;
+    background: #dcdde5;
+}
+
+.left label{
+    display: block;
+    margin-top: 10px;
+}
+
+.left select{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: none;
+}
+
+.generate{
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.generate:hover{
+    background: #00c6ff;
+    transform: scale(1.03);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.result{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.right{
+    width: 70%;
+    padding: 40px;
+    text-align: center;
+}
+
+.matrix{
+    margin-bottom: 20px;
+}
+
+.matrix-row{
+    display:flex;
+    justify-content:center;
+    margin:10px 0;
+}
+
+.matrix-row input{
+    width:55px;
+    padding:8px;
+    margin:5px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    text-align:center;
+}
+
+.matrix-row input:last-child{
+    border-left:3px solid #2a5298;
+}
+
+.solve{
+    padding: 10px 80px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.solve:hover{
+    background: #00c6ff;
+    transform: scale(1.05);
+    transition: 0.5s;
+}
+
+#steps{
+    margin-top: 30px;
+}
+
+.step-box{
+    background: #f5f6fa;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.step-box b{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.divider{
+    width: 80%;
+    height: 2px;
+    background: #2a5298;
+    margin: 20px auto;
+}
+
+.step-box table{
+    margin: 15px auto;
+    border-collapse: collapse;
+}
+
+.step-box td{
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+}
+
+.step-box td:last-child {
+    background: #4a6fb3;
+    color: white;
+    font-weight: bold;
+}

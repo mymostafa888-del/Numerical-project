@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>False Position Method</title>
+    <link rel="stylesheet" href="../Bisection/style_Bisection.css"/>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>False Position Method</h1>
+        <p>Numerical Analysis</p>
+    </div>
+<br><br>
+
+<form class="ent" onsubmit="nextStep(); return false;">
+
+    <div class="fx">
+        <label>F(x):</label>
+        <input type="text" id="functionInput" required placeholder="x^3 - 4*x + 1">
+    </div>
+
+    <br><br>
+
+    <div class="range">
+        <div>
+            <label>xl:</label>
+            <input type="number" id="xl" required step="any">
+        </div>
+
+        <div>
+            <label>xu:</label>
+            <input type="number" id="xu" required step="any">
+        </div>
+    </div>
+
+    <br><br>
+
+    <div class="centerBox">
+        <label>Error:</label>
+        <input type="number" id="es" required step="any">
+    </div>
+
+    <br><br>
+
+    <input class="btn" type="submit" value="Calculate">
+
+</form>
+
+<br><br>
+
+<table border="2">
+    <thead>
+        <tr>
+            <td>i</td>
+            <td>xl</td>
+            <td>xu</td>
+            <td>xr</td>
+            <td>ERROR</td>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<div id="finalResult"></div>
+</div>
+<script src="false_position.js"></script>
+</body>
+</html>

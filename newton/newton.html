@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Newton Method</title>
+    <link rel="stylesheet" href="../style_si_ne_se.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Newton Method</h1>
+        <p>Numerical Analysis</p>
+    </div>
+
+<br><br>
+
+<form class="ent" onsubmit="nextStep(); return false;">
+
+    <div class="centerBox">
+        <label>x0:</label>
+        <input type="number" id="x0" required step="any">
+    </div>
+    <br>
+    <div class="row1">
+        <div class="fx">
+            <label>f(x):</label>
+            <input type="text" id="functionInput" required placeholder="x^3 - 4*x + 1">
+        </div>
+
+        <div class="fx">
+            <label>f'(x):</label>
+            <input type="text" id="derivativeInput" required placeholder="3x^2 - 4">
+        </div>
+    </div>
+
+    <br>
+
+    <br>
+
+    <div class="centerBox">
+        <label>Error:</label>
+        <input type="number" id="es" required step="any">
+    </div>
+
+    <br><br>
+
+    <input class="btn" type="submit" value="Calculate">
+
+</form>
+
+<br><br><br>
+
+<table border="2">
+    <thead>
+        <tr>
+            <td>i</td>
+            <td>xi</td>
+            <td>f(xi)</td>
+            <td>f'(xi)</td>
+            <td>ERROR</td>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<div id="finalResult"></div>
+</div>
+<script src="newton.js"></script>
+
+</body>
+</html>
